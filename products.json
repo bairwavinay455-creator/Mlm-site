@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Vitamin C",
+    "price": 499,
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "name": "Protein Powder",
+    "price": 1499,
+    "image": "https://via.placeholder.com/200"
+  }
+]
